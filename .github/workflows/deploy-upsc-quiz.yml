@@ -1,5 +1,6 @@
 name: Deploy UPSC quiz to GitHub Pages
 
+# Publishes only the standalone quiz page, leaving the React app's source untouched.
 on:
   push:
     branches: [main]
